@@ -14,7 +14,6 @@ const Card: React.FC<CardProps> = ({ jogo, onEdit, onDelete }) => {
                 src={jogo.capaUrl}
                 alt={`Capa de ${jogo.titulo}`}
                 className="card-image"
-                // Adiciona um tratamento de erro simples caso a URL da capa falhe
                 onError={(e) => {
                     e.currentTarget.src = 'https://via.placeholder.com/280x200?text=Capa+Indisponível';
                 }}

@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { type Jogo, type NewJogo } from '../types/Jogo';
 
 interface FormProps {
-    initialData?: Jogo; // Jogo a ser editado (opcional)
-    onSubmit: (data: Jogo | NewJogo) => void; // Função de submissão
+    initialData?: Jogo; 
+    onSubmit: (data: Jogo | NewJogo) => void;
 }
 
 const initialFormState: NewJogo = {
@@ -17,7 +17,6 @@ const Form: React.FC<FormProps> = ({ initialData, onSubmit }) => {
     const [formData, setFormData] = useState<Jogo | NewJogo>(initialData || initialFormState);
 
     useEffect(() => {
-        // Atualiza o formulário se um novo 'initialData' for passado
         setFormData(initialData || initialFormState);
     }, [initialData]);
 
@@ -36,8 +35,7 @@ const Form: React.FC<FormProps> = ({ initialData, onSubmit }) => {
     return (
         <form onSubmit={handleSubmit} className="jogo-form">
             <h2>{isEditing ? 'Editar Jogo' : 'Cadastrar Novo Jogo'}</h2>
-
-            {/* Campos do Formulário */}
+            
             <input name="titulo" value={formData.titulo} onChange={handleChange} placeholder="Título do Jogo" required />
             <input name="genero" value={formData.genero} onChange={handleChange} placeholder="Gênero" required />
             <input

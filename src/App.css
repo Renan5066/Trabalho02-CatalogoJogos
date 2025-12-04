@@ -1,4 +1,4 @@
-/* --- Estilos Globais e do Corpo da Página --- */
+
 body {
   font-family: 'Arial', sans-serif;
   background-color: #f0f0f0;
@@ -14,7 +14,7 @@ body {
   padding: 0 15px;
 }
 
-/* --- Estilos do Header (Componente Header.tsx) --- */
+
 header {
   background-color: #004d99;
   /* Azul PS2 */
@@ -30,7 +30,7 @@ header h1 {
   letter-spacing: 2px;
 }
 
-/* --- Estilos do Formulário (Componente Form.tsx) --- */
+
 .jogo-form {
   background-color: white;
   padding: 20px;
@@ -58,7 +58,6 @@ header h1 {
 
 .btn-submit {
   background-color: #4CAF50;
-  /* Verde para ação principal */
   color: white;
   padding: 10px 15px;
   border: none;
@@ -72,7 +71,6 @@ header h1 {
   background-color: #45a049;
 }
 
-/* --- Estilos da Listagem (Página List.tsx) --- */
 h2 {
   color: #004d99;
   text-align: center;
@@ -83,11 +81,9 @@ h2 {
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  /* Layout responsivo em colunas */
   gap: 20px;
 }
 
-/* --- Estilos do Card (Componente Card.tsx) --- */
 .card {
   background-color: white;
   border-radius: 8px;
@@ -105,7 +101,6 @@ h2 {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  /* Garante que a imagem cubra a área sem distorcer */
   border-bottom: 1px solid #eee;
 }
 
@@ -134,12 +129,10 @@ h2 {
   font-size: 0.9em;
   transition: opacity 0.3s;
   flex: 1;
-  /* Faz os botões ocuparem espaço igual */
 }
 
 .btn-edit {
   background-color: #ff9800;
-  /* Laranja para Edição */
   color: white;
 }
 
@@ -149,7 +142,6 @@ h2 {
 
 .btn-delete {
   background-color: #f44336;
-  /* Vermelho para Exclusão */
   color: white;
 }
 
@@ -157,7 +149,6 @@ h2 {
   opacity: 0.9;
 }
 
-/* --- Responsividade (Ajustes para telas menores) --- */
 @media (max-width: 600px) {
   header h1 {
     font-size: 1.5em;
@@ -165,7 +156,6 @@ h2 {
 
   .card-grid {
     grid-template-columns: 1fr;
-    /* Uma única coluna em telas muito pequenas */
   }
 
   .jogo-form {
